@@ -6,7 +6,7 @@ pydantic[email]==2.13.5
 asyncpg==0.31.0
 redis==8.1.0
 bcrypt==5.0.0
-httpx==0.28.1
+httpx==0.29.0
 dnspython==2.8.0
 nanoid==2.0.0
 python-multipart==0.0.32
